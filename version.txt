@@ -1,1 +1,1 @@
-Windows 11 Pro 26H1 (28000.1.amd64fre.br_release.251103-1709)
+Windows 10 Enterprise 1511 (10586.0.amd64fre.th2_release.151029-1700)
